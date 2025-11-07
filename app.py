@@ -17,7 +17,9 @@ st.set_page_config(page_title="PeaceNet Policy Lab", layout="wide")
 # ---------------------------
 # 加载事件数据
 # ---------------------------
-@st.cache_data
+#@st.cache_data
+
+
 def load_events():
     """Load events.json and return list of event objects."""
     try:
@@ -46,10 +48,32 @@ if "metrics" not in st.session_state:
         "info_integrity": 0.0,
         "gov_capacity": 0.0,
         "media_trust": 0.0,
+        "trust": np.array([0.6, 0.55, 0.58, 0.62, 0.57, 0.60], dtype=float)
     }
 
+if "trust_history" not in st.session_state:
+    st.session_state.trust_history = [st.session_state.metrics["trust"].copy()]
+
+
+def record_history():
+    """每次点击政策后，将指标与信任曲线记录到历史"""
+    metrics = st.session_state.metrics
+
+    # 拷贝可绘制的标量部分
+    snapshot = {k: float(v) for k, v in metrics.items() if isinstance(v, (int, float, np.floating))}
+    st.session_state.history.append(snapshot)
+
+    # 强制复制信任数组（防止引用被覆盖）
+    if "trust" in metrics:
+        st.session_state.trust_history.append(np.array(metrics["trust"]).copy())
+
+
+
 if "history" not in st.session_state:
-    st.session_state.history = [st.session_state.metrics.copy()]
+    #st.session_state.history = [st.session_state.metrics.copy()]
+    # Initialize empty history
+    st.session_state.history = []
+    record_history()  # 只添加干净的第一帧
 
 if "current_event" not in st.session_state:
     st.session_state.current_event = random.choice(st.session_state.events) if st.session_state.events else None
@@ -61,26 +85,52 @@ def random_event(events):
     return random.choice(events) if events else None
 
 def apply_option_effects(option):
-    """Apply the deltas from a chosen policy option."""
+    """更新社会指标与群体信任，每次点击都产生可见变化"""
     m = st.session_state.metrics
-    m["approval"] += option.get("approval_delta", 0)
-    m["polarization"] += option.get("polar_delta", 0)
-    m["dialogue"] += option.get("dialogue_delta", 0)
-    m["fiscal_balance"] -= option.get("fiscal_delta", 0)
-    m["info_integrity"] += option.get("info_integrity_delta", 0)
-    m["gov_capacity"] += option.get("gov_cap_delta", 0)
-    m["media_trust"] += option.get("media_trust_delta", 0)
+
+    # 初始化信任（仅一次）
+    if "trust" not in m or not isinstance(m["trust"], (list, np.ndarray)):
+        m["trust"] = np.array([0.6, 0.55, 0.58, 0.62, 0.57, 0.60], dtype=float)
+    trust = np.array(m["trust"], dtype=float)
+
+    # === 1. 总体社会指标变化 ===
+    for key, delta_key in [
+        ("approval", "approval_delta"),
+        ("polarization", "polar_delta"),
+        ("dialogue", "dialogue_delta"),
+        ("info_integrity", "info_integrity_delta"),
+        ("gov_capacity", "gov_cap_delta"),
+        ("media_trust", "media_trust_delta")
+    ]:
+        m[key] += option.get(delta_key, 0.0)
+
+    # === 2. 群体信任随机波动 ===
+    # 产生真实随机数：使用 random 模块而非 np.random
+    noise = np.array([random.uniform(-0.03, 0.03) for _ in range(6)])
+
+    # 基于总体 approval / polarization 引导群体变化方向
+    base = 0.02 * m["approval"] - 0.01 * m["polarization"]
+
+    # 组合噪声 + 基础趋势
+    trust = np.clip(trust + base + noise, 0, 1)
+
+    # 保存
+    m["trust"] = trust
     return m
 
+
 def record_history():
-    #st.session_state.history.append(st.session_state.metrics.copy())
-    """记录当前指标状态（仅标量字段）"""
-    clean_snapshot = {}
-    for k, v in st.session_state.metrics.items():
-        # 只保留可转成浮点数的标量（排除数组、列表）
-        if isinstance(v, (int, float, np.floating)):
-            clean_snapshot[k] = float(v)
-    st.session_state.history.append(clean_snapshot)
+    """保存当前指标与信任曲线"""
+    m = st.session_state.metrics
+
+    # 记录标量指标
+    snapshot = {k: float(v) for k, v in m.items() if isinstance(v, (int, float, np.floating))}
+    st.session_state.history.append(snapshot)
+
+    # 记录群体信任（独立副本）
+    if "trust" in m:
+        st.session_state.trust_history.append(np.array(m["trust"]).copy())
+
 
 
 # ---------------------------
@@ -109,6 +159,7 @@ with left_col:
                 record_history()
                 st.session_state.current_event = random_event(st.session_state.events)
                 st.rerun()
+
 
         st.markdown("---")
         st.info("Choose different policy, observe system indicators change!")
@@ -217,6 +268,9 @@ with right_col:
     # st.pyplot(fig_radar)
 
     # ========== 折线趋势图 ==========
+
+    st.write("Debug trust sample:", st.session_state.metrics["trust"])
+    st.write("Trust history length:", len(st.session_state.trust_history))
     st.subheader(" Indicator Trends")
     hist_df = pd.DataFrame(st.session_state.history)
     fig_line, ax = plt.subplots(figsize=(6, 4))
@@ -228,3 +282,25 @@ with right_col:
     ax.legend(fontsize=7, loc="upper right")
     ax.grid(alpha=0.3)
     st.pyplot(fig_line)
+
+
+    # ========== 群体信任趋势图 ==========
+    st.subheader("群体信任趋势 (Group-level Trust Trends)")
+    if len(st.session_state.trust_history) > 1:
+        trust_df = pd.DataFrame(
+            st.session_state.trust_history,
+            columns=["Workers 工人", "Middle 中产", "Youth 青年", "Elderly 长者", "Elites 精英", "Immigrants 移民"]
+        )
+        fig_trust, ax_t = plt.subplots(figsize=(6, 4))
+        for col in trust_df.columns:
+            ax_t.plot(trust_df.index, trust_df[col], label=col)
+        ax_t.set_xlabel("Decision Step")
+        ax_t.set_ylabel("Trust Level")
+        ax_t.set_ylim(0, 1)
+        ax_t.set_title("Group-level Trust Evolution")
+        ax_t.legend(fontsize=7, loc="lower right")
+        ax_t.grid(alpha=0.3)
+        st.pyplot(fig_trust)
+    else:
+        st.info("No trust history yet.")
+
