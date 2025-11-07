@@ -1,0 +1,1109 @@
+{
+  "__comment": "PeaceNet Policy Lab — Events Dataset (UTF-8)",
+  "__comment2": "Each event is a serious public policy scenario with bilingual text and structured policy options.",
+  "__comment3": "Fields per option: trust_delta[workers, middle, youth, elderly, elite, immigrants], approval_delta, polar_delta, dialogue_delta, fiscal_delta, youth_delta, info_integrity_delta, ai_disinfo_delta, gov_cap_delta, media_trust_delta.",
+
+  "events": [
+
+    {
+      "id": "housing_crisis",
+      "title_en": "Housing Affordability Crisis",
+      "title_zh": "住房可负担性危机",
+      "desc_en": "Youth housing burden exceeds 50% of income in major cities. Early signs of skilled emigration appear.",
+      "desc_zh": "一线城市青年租金负担率超过收入的50%，出现技术与医护人才外流信号。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Impose rent stabilization and expand public rental housing.",
+          "text_zh": "实施租金稳定政策并扩大公共租赁住房供给。",
+          "trust_delta": [0.03, 0.01, 0.05, -0.01, -0.06, 0.02],
+          "approval_delta": 0.03,
+          "polar_delta": 0.02,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.05,
+          "youth_delta": 0.06,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Rely on market incentives for new supply, minimal direct control.",
+          "text_zh": "通过税收减免等方式激励市场增加供给，政府不直接控价。",
+          "trust_delta": [-0.02, 0.01, -0.03, 0.00, 0.03, -0.02],
+          "approval_delta": -0.01,
+          "polar_delta": 0.03,
+          "dialogue_delta": -0.01,
+          "fiscal_delta": -0.02,
+          "youth_delta": -0.03,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Mixed model: cooperative housing, targeted subsidies and a multi-stakeholder housing forum.",
+          "text_zh": "推行住房合作社、定向补贴与多方住房磋商平台的混合方案。",
+          "trust_delta": [0.02, 0.02, 0.04, 0.01, -0.02, 0.02],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.04,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.05,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.02,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "pension_sustainability",
+      "title_en": "Pension Sustainability Concerns",
+      "title_zh": "养老金可持续性压力",
+      "desc_en": "The aging ratio rises. Actuarial reports warn about long-term imbalances in the public pension system.",
+      "desc_zh": "老龄化程度加深，精算报告显示公共养老金未来存在明显缺口风险。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Gradually raise the statutory retirement age.",
+          "text_zh": "逐步延长法定退休年龄。",
+          "trust_delta": [0.00, -0.01, -0.02, -0.03, 0.02, 0.00],
+          "approval_delta": -0.02,
+          "polar_delta": 0.02,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": -0.05,
+          "youth_delta": -0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Increase payroll contribution rates.",
+          "text_zh": "提高社保缴费比例。",
+          "trust_delta": [-0.02, -0.02, -0.01, 0.01, 0.00, 0.00],
+          "approval_delta": -0.02,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": -0.04,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Combine moderate parametric reforms with a sovereign pension reserve fund.",
+          "text_zh": "通过适度参数调整与主权养老基金运营相结合进行改革。",
+          "trust_delta": [0.01, 0.00, 0.00, 0.00, 0.01, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": -0.03,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "ai_ethics",
+      "title_en": "AI Ethics and Transparency Framework",
+      "title_zh": "AI伦理与透明监管框架",
+      "desc_en": "AI systems are deployed in finance, policing and media. Concerns rise about bias, opacity and accountability.",
+      "desc_zh": "AI系统广泛用于金融、治安与媒体领域，社会对偏见、黑箱与问责机制的担忧上升。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Enact binding AI audit and algorithmic transparency law.",
+          "text_zh": "立法强制AI审计与算法透明。",
+          "trust_delta": [0.02, 0.02, 0.02, 0.01, -0.02, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.06,
+          "ai_disinfo_delta": -0.03,
+          "gov_cap_delta": -0.01,
+          "media_trust_delta": 0.02
+        },
+        {
+          "label": "B",
+          "text_en": "Adopt a voluntary industry ethics charter with light-touch oversight.",
+          "text_zh": "推动行业自律AI伦理公约，配合轻度监管。",
+          "trust_delta": [0.00, 0.01, 0.00, 0.00, 0.01, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.02,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "C",
+          "text_en": "Establish a regulatory sandbox for high-risk AI with mandatory reporting.",
+          "text_zh": "为高风险AI设立监管沙盒并要求强制信息披露。",
+          "trust_delta": [0.01, 0.02, 0.01, 0.00, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.03,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.02,
+          "media_trust_delta": 0.01
+        }
+      ]
+    },
+
+    {
+      "id": "youth_brain_drain",
+      "title_en": "Youth Brain Drain Signals",
+      "title_zh": "青年人才外流信号",
+      "desc_en": "High-skilled youth increasingly migrate abroad citing housing, wages and research opportunities.",
+      "desc_zh": "高技能青年因住房成本、薪资和科研机会不足而选择出国发展，趋势逐步加剧。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Introduce targeted talent retention packages and research grants.",
+          "text_zh": "推出面向青年高技能群体的定向留才计划和科研资助。",
+          "trust_delta": [0.01, 0.01, 0.04, 0.00, -0.01, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.05,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Prioritize macroeconomic growth and wait for trickle-down effects.",
+          "text_zh": "优先追求整体经济增长，相信“涓滴效应”能缓解问题。",
+          "trust_delta": [-0.01, 0.00, -0.03, 0.00, 0.01, -0.01],
+          "approval_delta": -0.01,
+          "polar_delta": 0.01,
+          "dialogue_delta": -0.01,
+          "fiscal_delta": 0.00,
+          "youth_delta": -0.03,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Launch a global mobility–return program with clear pathways back.",
+          "text_zh": "启动“全球流动—回流”项目，为出国青年提供清晰回国通道和岗位。",
+          "trust_delta": [0.00, 0.01, 0.03, 0.00, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.04,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "corporate_windfall_tax",
+      "title_en": "Corporate Windfall Gains Debate",
+      "title_zh": "企业暴利税讨论",
+      "desc_en": "Several sectors report record profits during crisis periods, raising fairness and legitimacy concerns.",
+      "desc_zh": "部分行业在危机期间获得异常高利润，引发社会对公平与制度合法性的质疑。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Impose a temporary windfall tax on excess crisis profits.",
+          "text_zh": "对应急暴利征收临时暴利税。",
+          "trust_delta": [0.03, 0.02, 0.03, 0.01, -0.05, 0.02],
+          "approval_delta": 0.03,
+          "polar_delta": 0.02,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": -0.03,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Encourage voluntary reinvestment into R&D and public projects.",
+          "text_zh": "鼓励企业将超额利润自愿投入研发和公共项目。",
+          "trust_delta": [0.00, 0.01, 0.00, 0.00, 0.01, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "C",
+          "text_en": "Create a transparent public registry of crisis profits and contributions.",
+          "text_zh": "建立危机期间企业利润与贡献的透明公共数据库。",
+          "trust_delta": [0.01, 0.02, 0.01, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.02,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.02
+        }
+      ]
+    },
+
+    {
+      "id": "immigration_integration",
+      "title_en": "Immigration Integration Tension",
+      "title_zh": "移民融合紧张",
+      "desc_en": "Integration outcomes vary across regions. Perceptions of unfairness and cultural distance emerge.",
+      "desc_zh": "不同地区的移民融合效果差异较大，本地居民出现不公平感和文化距离感。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Adopt a work-first integration model with language and skills programs.",
+          "text_zh": "实施“就业优先”模式，配套语言与技能培训。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.00, 0.00, 0.03],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Create a national cultural integration council.",
+          "text_zh": "设立国家级文化融合委员会，协调政策与叙事。",
+          "trust_delta": [0.00, 0.01, 0.00, 0.00, 0.00, 0.02],
+          "approval_delta": 0.00,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "C",
+          "text_en": "Pilot local co-governance councils with migrant and resident representatives.",
+          "text_zh": "在部分城市试点由移民与本地居民共同参与的地方协商委员会。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.01, 0.00, 0.03],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.03,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        }
+      ]
+    },
+
+    {
+      "id": "information_integrity_crisis",
+      "title_en": "Information Integrity Crisis",
+      "title_zh": "信息可信度危机",
+      "desc_en": "Survey data show declining trust in news sources and rising belief in conspiracy narratives.",
+      "desc_zh": "调查显示公众对传统媒体信任下降，阴谋论与极端叙事传播加剧。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Establish an independent fact-checking and information integrity agency.",
+          "text_zh": "设立独立的事实核查与信息完整性机构。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.01, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.06,
+          "ai_disinfo_delta": -0.03,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.05
+        },
+        {
+          "label": "B",
+          "text_en": "Launch media literacy campaigns without regulatory changes.",
+          "text_zh": "发起媒体素养宣传活动，但不调整监管框架。",
+          "trust_delta": [0.00, 0.00, 0.01, 0.00, 0.00, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.02,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "C",
+          "text_en": "Create a transparent open-data portal on media ownership and funding.",
+          "text_zh": "建立媒体所有权和资金来源的透明开放数据平台。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.03,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.03
+        }
+      ]
+    },
+
+    {
+      "id": "healthcare_capacity",
+      "title_en": "Public Healthcare Capacity Strain",
+      "title_zh": "公共医疗系统承载压力",
+      "desc_en": "Waiting times increase; frontline staff report burnout and retention issues.",
+      "desc_zh": "就诊等待时间延长，一线医护人员出现严重疲惫与流失问题。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Increase health levy and invest directly in staff and capacity.",
+          "text_zh": "提高医疗税并直接投入人力与床位扩容。",
+          "trust_delta": [0.02, 0.01, 0.01, 0.02, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.05,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Expand public-private partnerships for non-critical services.",
+          "text_zh": "通过公私合营分担部分非急诊与常规服务。",
+          "trust_delta": [0.00, 0.01, 0.00, 0.00, 0.01, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Invest in primary care and digital triage to reduce hospital load.",
+          "text_zh": "加强基层医疗与数字分诊系统，减轻医院压力。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.01, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.02,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "middle_class_stagnation",
+      "title_en": "Middle-Class Stagnation",
+      "title_zh": "中产阶级收入与机会停滞",
+      "desc_en": "Real incomes stagnate while asset prices rise. Perception of a shrinking middle intensifies.",
+      "desc_zh": "实际收入增长缓慢而资产价格上涨，“中产挤压感”和阶层焦虑扩大。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Introduce targeted middle-income tax relief.",
+          "text_zh": "对中等收入群体实施定向减税。",
+          "trust_delta": [0.00, 0.03, 0.01, 0.00, -0.01, 0.00],
+          "approval_delta": 0.02,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Expand wage subsidy for low and middle earners.",
+          "text_zh": "扩大对低收入和中等收入者的工资补贴。",
+          "trust_delta": [0.02, 0.02, 0.01, 0.00, -0.02, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.04,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Create a productivity and lifelong learning fund.",
+          "text_zh": "设立生产率与终身学习发展基金。",
+          "trust_delta": [0.01, 0.02, 0.02, 0.00, 0.00, 0.00],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "tech_unemployment",
+      "title_en": "Technological Unemployment Anxiety",
+      "title_zh": "技术性失业焦虑",
+      "desc_en": "Automation and AI threaten routine jobs. Public fear about long-term displacement grows.",
+      "desc_zh": "自动化与AI替代部分岗位，引发公众对长期失业与岗位消失的担心。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Explore an automation tax to fund reskilling.",
+          "text_zh": "考虑设立自动化税，用于资助再培训项目。",
+          "trust_delta": [0.02, 0.01, 0.02, 0.00, -0.03, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": -0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Mandate corporate retraining and transition plans.",
+          "text_zh": "要求大型企业制定员工再培训与转岗计划。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.00, -0.02, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Create universal learning accounts for all workers.",
+          "text_zh": "为所有劳动者建立终身学习账户。",
+          "trust_delta": [0.01, 0.02, 0.03, 0.00, -0.01, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.03,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "infra_debt",
+      "title_en": "Infrastructure Debt Risk",
+      "title_zh": "基础设施债务风险",
+      "desc_en": "Large-scale projects accumulate; debt ratios approach warning thresholds.",
+      "desc_zh": "多项大型基建项目并行推进，公共债务接近预警线。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Suspend new mega-projects and review ROI.",
+          "text_zh": "暂停新大型项目，系统评估投资回报。",
+          "trust_delta": [0.00, 0.01, 0.00, 0.01, 0.01, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": -0.05,
+          "youth_delta": -0.01,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "B",
+          "text_en": "Create a sovereign infrastructure fund.",
+          "text_zh": "设立主权基础设施基金。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.00, 0.01, 0.00],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": -0.03,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Publish full project-level transparency dashboards.",
+          "text_zh": "公开所有基建项目的成本、债务与回报数据。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.02,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.02
+        }
+      ]
+    },
+
+    {
+      "id": "fertility_incentives",
+      "title_en": "Fertility Incentive Program Debate",
+      "title_zh": "生育激励政策争议",
+      "desc_en": "Low fertility raises long-term demographic concerns. Public debates question what is fair and effective.",
+      "desc_zh": "低生育率引发长期人口与养老压力争论，社会对激励方式的公平性与有效性存在分歧。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Provide direct cash subsidies per child.",
+          "text_zh": "对新生儿家庭发放直接现金补贴。",
+          "trust_delta": [0.01, 0.01, 0.00, 0.01, -0.01, 0.00],
+          "approval_delta": 0.01,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Combine housing, childcare and workplace flexibility support.",
+          "text_zh": "综合提供住房支持、托育服务和弹性工作制度。",
+          "trust_delta": [0.01, 0.02, 0.02, 0.01, -0.01, 0.00],
+          "approval_delta": 0.02,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.04,
+          "youth_delta": 0.03,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Partner with employers for co-funded parental support.",
+          "text_zh": "与用人单位合作，共同分担育儿支持成本。",
+          "trust_delta": [0.00, 0.01, 0.01, 0.00, 0.00, 0.00],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "green_transition",
+      "title_en": "Environmental Transition Shock",
+      "title_zh": "绿色转型的经济冲击",
+      "desc_en": "Rapid carbon reduction measures hit certain sectors and regions harder.",
+      "desc_zh": "快速减排与能源转型对特定行业和地区造成较大冲击，形成分配争议。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Introduce a broad carbon tax immediately.",
+          "text_zh": "立即实施全面碳税。",
+          "trust_delta": [-0.02, -0.01, 0.01, 0.00, 0.01, 0.00],
+          "approval_delta": -0.01,
+          "polar_delta": 0.02,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": -0.03,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Use green bonds and targeted support for affected workers.",
+          "text_zh": "发行绿色债券，并对受影响劳动者提供转型支持。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Establish a Just Transition Council with unions and firms.",
+          "text_zh": "设立由工会与企业共同参与的“公平转型委员会”。",
+          "trust_delta": [0.02, 0.01, 0.02, 0.01, -0.01, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.03,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        }
+      ]
+    },
+
+    {
+      "id": "public_safety_trust",
+      "title_en": "Public Safety vs Trust",
+      "title_zh": "公共安全与社会信任平衡",
+      "desc_en": "A series of incidents trigger calls for tougher policing and also concerns about overreach.",
+      "desc_zh": "多起治安事件引发社会对强化执法的呼声，同时担忧执法过度与信任流失。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Increase policing powers and visible patrols.",
+          "text_zh": "扩大警力与执法权，加强高可见度巡逻。",
+          "trust_delta": [0.01, 0.01, -0.01, 0.02, 0.01, -0.02],
+          "approval_delta": 0.00,
+          "polar_delta": 0.02,
+          "dialogue_delta": -0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": -0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Implement community policing and local safety councils.",
+          "text_zh": "推行社区警务，与居民共同制定安全策略。",
+          "trust_delta": [0.02, 0.02, 0.02, 0.01, 0.00, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "C",
+          "text_en": "Invest in preventive measures and mental health interventions.",
+          "text_zh": "加大对预防性措施与心理健康干预的投入。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.00, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "education_inequality",
+      "title_en": "Education Inequality",
+      "title_zh": "教育机会不平等",
+      "desc_en": "Access to top schools is increasingly linked to income and location.",
+      "desc_zh": "优质教育资源与家庭收入和地区高度绑定，社会流动性受限。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Maintain merit-only admissions.",
+          "text_zh": "坚持唯成绩录取标准。",
+          "trust_delta": [-0.01, 0.00, -0.02, 0.00, 0.01, -0.01],
+          "approval_delta": -0.01,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.00,
+          "youth_delta": -0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Introduce mobility scholarships for disadvantaged students.",
+          "text_zh": "为弱势学生提供流动奖学金与住宿支持。",
+          "trust_delta": [0.01, 0.02, 0.03, 0.00, -0.01, 0.02],
+          "approval_delta": 0.02,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.03,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Adopt a holistic access model with regional quotas.",
+          "text_zh": "采用综合评价并设置地区与家庭背景配额。",
+          "trust_delta": [0.00, 0.01, 0.02, 0.00, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "rural_revitalization",
+      "title_en": "Rural Revitalization Challenge",
+      "title_zh": "乡村振兴与区域不平衡",
+      "desc_en": "Rural areas face aging, out-migration and weak services.",
+      "desc_zh": "部分乡村地区人口老龄化、外流严重，公共服务不足。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Provide direct subsidies to rural households.",
+          "text_zh": "向农村家庭发放直接补贴。",
+          "trust_delta": [0.02, 0.00, 0.00, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Create rural innovation and digital service zones.",
+          "text_zh": "设立乡村创新与数字服务试验区。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.00, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Support local cooperatives and community-owned services.",
+          "text_zh": "支持当地合作社和社区自有服务体系。",
+          "trust_delta": [0.02, 0.00, 0.01, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "anti_corruption",
+      "title_en": "Anti-Corruption Confidence Cycle",
+      "title_zh": "反腐与制度信心循环",
+      "desc_en": "Corruption scandals erode institutional trust; public demands strong response.",
+      "desc_zh": "多起腐败案件削弱公众对制度的信任，呼吁强力整顿。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Launch a high-intensity crackdown campaign.",
+          "text_zh": "发起高强度集中反腐行动。",
+          "trust_delta": [0.02, 0.01, 0.01, 0.01, -0.02, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": 0.01,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.01,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "B",
+          "text_en": "Increase transparency and asset disclosure requirements.",
+          "text_zh": "提高官员资产公开和决策透明度要求。",
+          "trust_delta": [0.02, 0.02, 0.02, 0.02, -0.01, 0.02],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.03,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.03
+        },
+        {
+          "label": "C",
+          "text_en": "Strengthen whistleblower protections and independent oversight.",
+          "text_zh": "强化举报人保护与独立监督机制。",
+          "trust_delta": [0.01, 0.01, 0.01, 0.01, -0.01, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.02,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.02
+        }
+      ]
+    },
+
+    {
+      "id": "mental_health",
+      "title_en": "Public Mental Health Capacity Gap",
+      "title_zh": "全民心理健康服务缺口",
+      "desc_en": "Depression, anxiety and suicide risks increase; existing services are insufficient.",
+      "desc_zh": "抑郁、焦虑与自杀风险上升，当前心理健康服务覆盖明显不足。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Set up a nationwide crisis hotline network.",
+          "text_zh": "建立全国统一心理危机热线网络。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.01, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Subsidize therapy and integrate services into primary care.",
+          "text_zh": "为心理治疗提供补贴，并纳入基层医疗体系。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.01, 0.00, 0.01],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.03,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Develop community resilience and peer-support programs.",
+          "text_zh": "发展社区层面的心理互助与韧性建设项目。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.01, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "digital_divide",
+      "title_en": "Digital Divide",
+      "title_zh": "数字鸿沟",
+      "desc_en": "Low-income and rural communities lag in connectivity and digital skills.",
+      "desc_zh": "低收入与偏远地区在网络接入和数字技能方面明显落后。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Subsidize broadband access for low-income households.",
+          "text_zh": "为低收入家庭提供宽带接入补贴。",
+          "trust_delta": [0.02, 0.01, 0.02, 0.01, -0.01, 0.02],
+          "approval_delta": 0.02,
+          "polar_delta": 0.00,
+          "dialogue_delta": 0.00,
+          "fiscal_delta": 0.03,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.00,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "B",
+          "text_en": "Launch public digital literacy training centers.",
+          "text_zh": "设立公共数字素养培训中心。",
+          "trust_delta": [0.01, 0.01, 0.02, 0.00, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.02,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        },
+        {
+          "label": "C",
+          "text_en": "Combine infrastructure, devices and skills programs.",
+          "text_zh": "综合推进基础设施、设备补贴与技能培训计划。",
+          "trust_delta": [0.02, 0.01, 0.02, 0.01, -0.01, 0.02],
+          "approval_delta": 0.02,
+          "polar_delta": -0.01,
+          "dialogue_delta": 0.02,
+          "fiscal_delta": 0.04,
+          "youth_delta": 0.03,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": 0.00,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.00
+        }
+      ]
+    },
+
+    {
+      "id": "polarization_management",
+      "title_en": "Social Polarization Management",
+      "title_zh": "社会极化管理",
+      "desc_en": "Distinct echo chambers emerge in media and online spaces; mutual distrust rises.",
+      "desc_zh": "媒体与网络舆论中形成明显回音室，不同群体间互不信任。",
+      "options": [
+        {
+          "label": "A",
+          "text_en": "Impose limits on algorithmic amplification of extreme content.",
+          "text_zh": "对极端内容的算法推送进行限制。",
+          "trust_delta": [0.01, 0.01, 0.00, 0.01, -0.01, 0.00],
+          "approval_delta": 0.00,
+          "polar_delta": -0.02,
+          "dialogue_delta": 0.01,
+          "fiscal_delta": 0.00,
+          "youth_delta": 0.00,
+          "info_integrity_delta": 0.02,
+          "ai_disinfo_delta": -0.02,
+          "gov_cap_delta": 0.00,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "B",
+          "text_en": "Fund cross-group civic projects and dialogues.",
+          "text_zh": "资助跨群体的公民合作项目与对话平台。",
+          "trust_delta": [0.02, 0.02, 0.02, 0.02, 0.00, 0.02],
+          "approval_delta": 0.02,
+          "polar_delta": -0.02,
+          "dialogue_delta": 0.03,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        },
+        {
+          "label": "C",
+          "text_en": "Establish a permanent public deliberation assembly.",
+          "text_zh": "设立常设的公共审议议会，引入公民陪审式讨论。",
+          "trust_delta": [0.01, 0.02, 0.02, 0.01, 0.00, 0.01],
+          "approval_delta": 0.01,
+          "polar_delta": -0.02,
+          "dialogue_delta": 0.04,
+          "fiscal_delta": 0.02,
+          "youth_delta": 0.01,
+          "info_integrity_delta": 0.01,
+          "ai_disinfo_delta": -0.01,
+          "gov_cap_delta": 0.01,
+          "media_trust_delta": 0.01
+        }
+      ]
+    }
+
+  ]
+}
